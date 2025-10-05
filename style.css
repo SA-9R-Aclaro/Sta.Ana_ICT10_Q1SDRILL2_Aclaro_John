@@ -1,0 +1,58 @@
+/* Simple styling for the student profile form and output */
+body {
+	font-family: Inter, Arial, sans-serif;
+	padding: 20px;
+	background-image: url('tek.gif') ;
+    background-size: cover;
+    background-repeat: no-repeat;
+	color: #111;
+
+}
+
+h1 { 
+     background-color: rebeccapurple;
+     font: bold;
+     size: 50px;
+     border: 1px solid black;
+}
+
+label {
+	margin-top: 12px;
+	display: block;
+	font-weight: 600;
+}
+
+input[type="text"], input[type="number"] {
+	width: 320px;
+	padding: 8px 10px;
+	margin-top: 6px;
+	border: 1px solid whitesmoke;
+	border-radius: 6px;
+	box-sizing: border-box;
+}
+
+button {
+	margin-top: 12px;
+	padding: 10px 14px;
+	background: linear-gradient(180deg,blue, darkblue );
+	color: white;
+	border: none;
+	border-radius: 8px;
+	cursor: pointer;
+}
+
+#output {
+	margin-top: 18px;
+	background: #fff;
+	border: 1px solid #e6e6e6;
+	padding: 14px;
+	border-radius: 8px;
+	width: 560px;
+	white-space: pre-wrap;
+}
+
+@media (max-width: 640px) {
+	input[type="text"], input[type="number"], #output {
+		width: 100%;
+	}
+
